@@ -1,7 +1,8 @@
 # app.py
 
 import streamlit as st
-from rag_chain import ask_question
+
+from rag_graph import ask_question
 
 st.set_page_config(page_title="Local RAG Chat", page_icon="📚", layout="centered")
 
